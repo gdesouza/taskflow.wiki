@@ -1,1 +1,1 @@
-Footer
+Created by [Gus De Souza](https://github.com/gdesouza).
