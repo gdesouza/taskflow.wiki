@@ -4,6 +4,7 @@ Taskflow is an integrated CLI for tasks, calendars, and visualization. It helps 
 
 ## Table of Contents
 
+*   [Prerequisites](Prerequisites)
 *   [Installation](Installation)
 *   [User Guide](User-Guide)
 *   [Components](Components)

@@ -2,9 +2,7 @@
 
 Taskflow can be installed from source. Here are the detailed instructions for different operating systems.
 
-## Prerequisites
-
-*   Go 1.16 or higher.
+Before you begin, please ensure you have met the [prerequisites](Prerequisites).
 
 ## From Source
 
